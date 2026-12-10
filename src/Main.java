@@ -5,18 +5,6 @@ public class Main {
 
     public static void main(String[] args) throws Exception {
 
-        /*
-        ProcessBuilder pb = new ProcessBuilder(
-                "python/.venv/Scripts/python.exe",
-                "python/plotter_server.py"
-        );
-
-        pb.inheritIO();
-        Process pythonProcess = pb.start();
-
-        ServerCommunicator serverCommunicator = new ServerCommunicator();
-        */
-
         Window window = new Window(1280, 720);
         Shader shader = new Shader(window);
         Camera2D camera = new Camera2D(1.5f, 300, -600, window);
@@ -92,8 +80,6 @@ public class Main {
             scene.addPhysicsObject(Eyesaac);
         // ###
 
-
-
         userInterface.createButton("Right Button", 1150, 300, 100, 100, "./assets/button");
 
         userInterface.createSignalLight("Gravity Indicator", 1168, 225, 4, "./assets/led_on.png");
@@ -130,13 +116,10 @@ public class Main {
             userInterface.render();
 
             Log.print("" + deltaTime);
-            //serverCommunicator.sendValues(deltaTime);
 
             glfwSwapBuffers(window.window);
 
         }
-
-        //pythonProcess.destroy();
 
         shader.terminate();
 
