@@ -1,3 +1,5 @@
+package high_level_objects;
+
 public class SignalLight extends ObjectGUI{
 
     Animation_Old animation;

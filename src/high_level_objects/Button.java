@@ -1,4 +1,9 @@
-public class Button extends ObjectGUI{
+package high_level_objects;
+
+import core_objects.ObjectGUI;
+import graphics.Texture;
+
+public class Button extends ObjectGUI {
 
     Texture texNormal;
     Texture texHovered;

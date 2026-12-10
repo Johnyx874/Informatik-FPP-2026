@@ -1,3 +1,5 @@
+package graphics;
+
 import static org.lwjgl.opengl.GL30.*;
 
 public class Shader {
@@ -119,7 +121,7 @@ public class Shader {
         setVec2_2D("u_ScreenSize", window.width, window.height);
         unbind();
 
-        Log.print("Shader 2D created!");
+        Log.print("graphics.Shader 2D created!");
 
 
         shaderGUI = createShader(vertexShaderGUI, fragmentShader);
@@ -128,7 +130,7 @@ public class Shader {
         setVec2_GUI("u_ScreenSize", window.width, window.height);
         unbind();
 
-        Log.print("Shader GUI created!");
+        Log.print("graphics.Shader GUI created!");
 
 
     }

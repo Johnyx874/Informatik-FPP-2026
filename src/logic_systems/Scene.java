@@ -1,4 +1,10 @@
-import javax.swing.*;
+package logic_systems;
+
+import graphics.Camera2D;
+import graphics.Renderer2D;
+import graphics.Shader;
+import graphics.Window;
+
 import java.util.ArrayList;
 
 public class Scene {
@@ -23,7 +29,7 @@ public class Scene {
         allObjects = new ArrayList<>();
         physicsObjects = new ArrayList<>();
 
-        Log.print("Scene created!");
+        Log.print("logic_systems.Scene created!");
     }
 
     public Entity createEntity(String name, float x, float y, float width, float height, String texPath) {
@@ -35,7 +41,7 @@ public class Scene {
         physicsObjects.add(obj);
         allObjects.add(obj);
 
-        Log.print("Entity '" + obj.name + "' created!");
+        Log.print("high_level_objects.Entity '" + obj.name + "' created!");
 
         return obj;
     }
@@ -48,7 +54,7 @@ public class Scene {
         physicsObjects.add(obj);
         allObjects.add(obj);
 
-        Log.print("PhysicsObject '" + obj.name + "' created!");
+        Log.print("game_objects.PhysicsObject '" + obj.name + "' created!");
 
         return obj;
     }
@@ -60,7 +66,7 @@ public class Scene {
 
         allObjects.add(obj);
 
-        Log.print("Object2D '" + obj.name + "' created!");
+        Log.print("game_objects.Object2D '" + obj.name + "' created!");
 
         return obj;
     }

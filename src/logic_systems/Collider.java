@@ -1,9 +1,14 @@
+package logic_systems;
+
+import core_objects.PhysicsObject;
+import utility.Vector2;
+import utility.Log;
 
 public class Collider {
 
     PhysicsObject owner;
 
-    Vector2 position;
+    public Vector2 position;
 
     float width;
     float height;
@@ -11,7 +16,7 @@ public class Collider {
     boolean isDynamic;
     boolean isGhost;
 
-    Collider(PhysicsObject owner, float x, float y, float width, float height, boolean isDynamic) {
+    public Collider(PhysicsObject owner, float x, float y, float width, float height, boolean isDynamic) {
 
         this.owner = owner;
 

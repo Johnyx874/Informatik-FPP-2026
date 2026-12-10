@@ -1,3 +1,8 @@
+package logic_systems;
+
+import graphics.Camera2D;
+import graphics.Window;
+
 import static org.lwjgl.glfw.GLFW.*;
 
 public class Input {

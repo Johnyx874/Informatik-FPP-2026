@@ -1,4 +1,6 @@
-import java.util.ArrayList;
+package high_level_objects;
+
+import core_objects.PhysicsObject;
 
 public class Entity extends PhysicsObject {
 

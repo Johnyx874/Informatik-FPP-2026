@@ -1,3 +1,5 @@
+package graphics;
+
 import java.util.ArrayList;
 
 import static org.lwjgl.opengl.GL11.GL_TRIANGLE_FAN;
@@ -13,7 +15,7 @@ public class RendererGUI {
         this.window = window;
         this.shader = shader;
 
-        Log.print("Renderer2D for ObjectGUI created!");
+        Log.print("graphics.Renderer2D for game_objects.ObjectGUI created!");
     }
 
     public void renderGUI(ArrayList<ObjectGUI> objects) {

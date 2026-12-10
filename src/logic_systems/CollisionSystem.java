@@ -1,3 +1,7 @@
+package logic_systems;
+
+import core_objects.PhysicsObject;
+
 import java.util.ArrayList;
 
 public class CollisionSystem {
@@ -20,7 +24,7 @@ public class CollisionSystem {
 
                 if (!separated) {
                     /*
-                    Log.print(
+                    utility.Log.print(
                             objects.get(i).name + " collides with " + objects.get(j).name
                     );
                     */

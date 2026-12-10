@@ -1,9 +1,8 @@
-import static java.lang.Boolean.FALSE;
-import static java.lang.Boolean.TRUE;
-import static org.lwjgl.glfw.GLFW.*;
-import static org.lwjgl.glfw.GLFW.GLFW_KEY_R;
-import static org.lwjgl.glfw.GLFW.GLFW_KEY_SPACE;
-import java.util.Random;
+package high_level_objects;
+
+import graphics.Texture;
+import logic_systems.Input;
+import utility.Vector2;
 
 
 public class Enemy extends Entity {

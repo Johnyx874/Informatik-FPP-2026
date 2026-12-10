@@ -1,6 +1,11 @@
+package core_objects;
+
+import graphics.Texture;
+import utility.Vector2;
+
 import static org.lwjgl.opengl.GL30.*;
 
-public class ObjectGUI {
+public class Object2D {
 
     public Vector2 position;
 
@@ -16,7 +21,7 @@ public class ObjectGUI {
 
     public boolean shouldDestroy;
 
-    public ObjectGUI(String name, float x, float y, String texPath) {
+    public Object2D(String name, float x, float y, String texPath) {
 
         this.name = name;
 
@@ -27,12 +32,13 @@ public class ObjectGUI {
         this.width = texture.width;
         this.height = texture.height;
 
+        this.shouldDestroy = false;
+
         createMesh();
 
-        Log.print("ObjectGUI '" + name + "' created!");
     }
 
-    public ObjectGUI(String name, float x, float y, float scale, String texPath) {
+    public Object2D(String name, float x, float y, float scale, String texPath) {
 
         this.name = name;
 
@@ -43,25 +49,27 @@ public class ObjectGUI {
         this.width = texture.width * scale;
         this.height = texture.height * scale;
 
+        this.shouldDestroy = false;
+
         createMesh();
 
-        Log.print("ObjectGUI '" + name + "' created!");
     }
 
-    public ObjectGUI(String name, float x, float y, float width, float height, String texPath) {
+    public Object2D(String name, float x, float y, float width, float height, String texPath) {
 
         this.name = name;
 
         this.position = new Vector2(x, y);
 
-        this.texture = new Texture(texPath);
-
         this.width = width;
         this.height = height;
 
+        this.texture = new Texture(texPath);
+
+        this.shouldDestroy = false;
+
         createMesh();
 
-        Log.print("ObjectGUI '" + name + "' created!");
     }
 
     private void createMesh() {
@@ -118,6 +126,6 @@ public class ObjectGUI {
         this.position = position;
     }
 
-    public void update() {}
+    public void update(float deltaTime) {}
 
 }

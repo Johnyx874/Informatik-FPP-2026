@@ -1,3 +1,5 @@
+package graphics;
+
 import static org.lwjgl.glfw.GLFW.*;
 import static org.lwjgl.glfw.GLFW.GLFW_KEY_DOWN;
 
@@ -18,7 +20,7 @@ public class Camera2D {
         this.height = window.height;
         this.moveSpeed = 500f;
         this.zoom = zoom;
-        Log.print("Camera2D created!");
+        Log.print("graphics.Camera2D created!");
     }
 
     public Vector2 getPosition() {
@@ -31,12 +33,12 @@ public class Camera2D {
     }
 
     /*
-    public Vector2 worldToCamera(Vector2 worldPos) {
+    public utility.Vector2 worldToCamera(utility.Vector2 worldPos) {
 
         float camX = worldPos.x - position.x + width / 2f;
         float camY = worldPos.y - position.y + height / 2f;
 
-        return new Vector2(camX, camY);
+        return new utility.Vector2(camX, camY);
     }
     */
 

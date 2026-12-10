@@ -1,3 +1,5 @@
+package graphics;
+
 import org.lwjgl.glfw.GLFWVidMode;
 import org.lwjgl.opengl.GL;
 import static org.lwjgl.opengl.GL11.*;
@@ -7,7 +9,7 @@ public class Window {
 
     int width;
     int height;
-    long window;
+    public long window;
 
     public Window(int w, int h) {
 
@@ -41,6 +43,6 @@ public class Window {
 
         glEnable(GL_TEXTURE_2D);
 
-        Log.print("Window created!");
+        Log.print("graphics.Window created!");
     }
 }

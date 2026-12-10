@@ -1,3 +1,7 @@
+package high_level_objects;
+
+import graphics.Window;
+
 import java.util.ArrayList;
 import static org.lwjgl.glfw.GLFW.*;
 
@@ -23,15 +27,15 @@ public class Station {
 
         size = 150f;
 
-        StationCore = new Object2D("Station Core", this.position.x, this.position.y,
+        StationCore = new Object2D("high_level_objects.Station Core", this.position.x, this.position.y,
                 size, size, "./assets/station/station_core.png" );
-        StationTop = new Object2D("Station Top", this.position.x, this.position.y,
+        StationTop = new Object2D("high_level_objects.Station Top", this.position.x, this.position.y,
                 size, size, "./assets/station/station_top.png" );
-        StationLeft = new Object2D("Station Left", this.position.x, this.position.y,
+        StationLeft = new Object2D("high_level_objects.Station Left", this.position.x, this.position.y,
                 size, size, "./assets/station/station_left.png" );
-        StationBottom = new Object2D("Station Bottom", this.position.x, this.position.y,
+        StationBottom = new Object2D("high_level_objects.Station Bottom", this.position.x, this.position.y,
                 size, size, "./assets/station/station_bottom.png" );
-        StationRight = new Object2D("Station Right", this.position.x, this.position.y,
+        StationRight = new Object2D("high_level_objects.Station Right", this.position.x, this.position.y,
                 size, size, "./assets/station/station_right.png" );
 
         allStationParts.add(StationCore);

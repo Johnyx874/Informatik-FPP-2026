@@ -1,7 +1,12 @@
-import sun.misc.Signal;
+package core_objects;
+
+import graphics.RendererGUI;
+import graphics.Shader;
+import graphics.Window;
+import high_level_objects.Button;
+import high_level_objects.SignalLight;
 
 import java.util.ArrayList;
-import java.util.Objects;
 
 public class UserInterface {
 
@@ -33,7 +38,7 @@ public class UserInterface {
         buttons.add(obj);
         objects.add(obj);
 
-        Log.print("ObjectGUI '" + obj.name + "' created!");
+        Log.print("game_objects.ObjectGUI '" + obj.name + "' created!");
 
         return obj;
     }
@@ -72,9 +77,9 @@ public class UserInterface {
                 }
 
                 switch (button.name) {
-                    case "Left Button" -> Event.leftButtonPressed = true;
-                    case "Right Button" -> Event.rightButtonPressed = true;
-                    case "Middle Button" -> Event.middleButtonPressed = true;
+                    case "Left high_level_objects.Button" -> Event.leftButtonPressed = true;
+                    case "Right high_level_objects.Button" -> Event.rightButtonPressed = true;
+                    case "Middle high_level_objects.Button" -> Event.middleButtonPressed = true;
                 }
 
             }

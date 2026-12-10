@@ -1,3 +1,5 @@
+package graphics;
+
 import static org.lwjgl.opengl.GL11.*;
 import static org.lwjgl.opengl.GL13C.GL_TEXTURE0;
 import static org.lwjgl.opengl.GL13C.glActiveTexture;
@@ -10,8 +12,8 @@ import java.nio.ByteBuffer;
 
 public class Texture {
     private int texID;
-    int width;
-    int height;
+    public int width;
+    public int height;
 
     public Texture(String filename) {
         try {
@@ -57,7 +59,7 @@ public class Texture {
             throw new RuntimeException("Failed to load texture: " + filename);
         }
 
-        Log.print("Texture loaded: " + filename);
+        Log.print("graphics.Texture loaded: " + filename);
     }
 
     public void bind() {

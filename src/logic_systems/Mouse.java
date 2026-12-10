@@ -1,3 +1,10 @@
+package logic_systems;
+
+import core_objects.Object2D;
+import core_objects.ObjectGUI;
+import graphics.Camera2D;
+import utility.Vector2;
+
 import static org.lwjgl.glfw.GLFW.*;
 
 public class Mouse {

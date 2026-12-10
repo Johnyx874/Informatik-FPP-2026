@@ -1,3 +1,10 @@
+package high_level_objects;
+
+import graphics.Animation;
+import graphics.Texture;
+import logic_systems.Event;
+import logic_systems.Input;
+
 import static org.lwjgl.glfw.GLFW.*;
 
 public class Player extends Entity {
@@ -107,13 +114,13 @@ public class Player extends Entity {
         /*
         if (input.clicked(GLFW_KEY_R) && texture == texHelmetOn) {
             texture = texHelmetOff;
-            Log.print("< AHHH! I CAN'T BREATHE!! >");
+            utility.Log.print("< AHHH! I CAN'T BREATHE!! >");
 
             movementSpeed = 1f;
         }
         else if (input.clicked(GLFW_KEY_R) && texture == texHelmetOff) {
             texture = texHelmetOn;
-            Log.print("< Puh.. some air.. >");
+            utility.Log.print("< Puh.. some air.. >");
 
             movementSpeed = 2f;
         }

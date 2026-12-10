@@ -1,4 +1,8 @@
+package core_objects;
 
+import logic_systems.Collider;
+import utility.Vector2;
+import utility.Log;
 
 public class PhysicsObject extends Object2D {
 
