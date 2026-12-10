@@ -5,7 +5,7 @@ public class Main {
 
     public static void main(String[] args) throws Exception {
 
-
+        /*
         ProcessBuilder pb = new ProcessBuilder(
                 "python/.venv/Scripts/python.exe",
                 "python/plotter_server.py"
@@ -15,6 +15,7 @@ public class Main {
         Process pythonProcess = pb.start();
 
         ServerCommunicator serverCommunicator = new ServerCommunicator();
+        */
 
         Window window = new Window(1280, 720);
         Shader shader = new Shader(window);
@@ -129,13 +130,13 @@ public class Main {
             userInterface.render();
 
             Log.print("" + deltaTime);
-            serverCommunicator.sendValues(deltaTime);
+            //serverCommunicator.sendValues(deltaTime);
 
             glfwSwapBuffers(window.window);
 
         }
 
-        pythonProcess.destroy();
+        //pythonProcess.destroy();
 
         shader.terminate();
 
