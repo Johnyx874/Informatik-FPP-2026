@@ -19,11 +19,11 @@ public class Animation {
 
     }
 
-    void addSlide(String texPath) {
+    public void addSlide(String texPath) {
         textures.add(new Texture(texPath));
     }
 
-    Texture update(float deltaTime) {
+    public Texture update(float deltaTime) {
 
         timer += deltaTime;
 
@@ -38,7 +38,7 @@ public class Animation {
         return tex;
     }
 
-    void resetState() {
+    public void resetState() {
         this.state = 0;
     }
 

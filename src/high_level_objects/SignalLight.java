@@ -1,6 +1,10 @@
 package high_level_objects;
 
-public class SignalLight extends ObjectGUI{
+import core_objects.ObjectGUI;
+import graphics.Animation_Old;
+import logic_systems.Event;
+
+public class SignalLight extends ObjectGUI {
 
     Animation_Old animation;
 

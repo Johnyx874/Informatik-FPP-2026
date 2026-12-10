@@ -70,10 +70,10 @@ public class Animation_Old {
         textures.set(3, new Texture(filename));
     }
 
-    void assignOn(String filename) {
+    public void assignOn(String filename) {
         textures.set(4, new Texture(filename));
     }
-    void assignOff(String filename) {
+    public void assignOff(String filename) {
         textures.set(5, new Texture(filename));
     }
 
@@ -90,10 +90,10 @@ public class Animation_Old {
         return textures.get(3);
     }
 
-    Texture getOn() {
+    public Texture getOn() {
         return textures.get(4);
     }
-    Texture getOff() {
+    public Texture getOff() {
         return textures.get(5);
     }
 

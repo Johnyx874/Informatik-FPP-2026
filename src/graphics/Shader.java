@@ -1,5 +1,7 @@
 package graphics;
 
+import utility.Log;
+
 import static org.lwjgl.opengl.GL30.*;
 
 public class Shader {

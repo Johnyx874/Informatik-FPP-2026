@@ -1,6 +1,8 @@
 package high_level_objects;
 
+import core_objects.Object2D;
 import graphics.Window;
+import utility.Vector2;
 
 import java.util.ArrayList;
 import static org.lwjgl.glfw.GLFW.*;

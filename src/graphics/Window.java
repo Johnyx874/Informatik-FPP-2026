@@ -1,5 +1,7 @@
 package graphics;
 
+import utility.Log;
+
 import org.lwjgl.glfw.GLFWVidMode;
 import org.lwjgl.opengl.GL;
 import static org.lwjgl.opengl.GL11.*;

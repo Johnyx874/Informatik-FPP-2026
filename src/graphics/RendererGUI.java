@@ -1,5 +1,8 @@
 package graphics;
 
+import core_objects.ObjectGUI;
+import utility.Log;
+
 import java.util.ArrayList;
 
 import static org.lwjgl.opengl.GL11.GL_TRIANGLE_FAN;

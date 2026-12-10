@@ -1,5 +1,9 @@
 package graphics;
 
+import utility.Vector2;
+import utility.Log;
+import logic_systems.Input;
+
 import static org.lwjgl.glfw.GLFW.*;
 import static org.lwjgl.glfw.GLFW.GLFW_KEY_DOWN;
 

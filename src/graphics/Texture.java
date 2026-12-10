@@ -1,5 +1,7 @@
 package graphics;
 
+import utility.Log;
+
 import static org.lwjgl.opengl.GL11.*;
 import static org.lwjgl.opengl.GL13C.GL_TEXTURE0;
 import static org.lwjgl.opengl.GL13C.glActiveTexture;

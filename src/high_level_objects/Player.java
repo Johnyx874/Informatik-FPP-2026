@@ -1,5 +1,7 @@
 package high_level_objects;
 
+import utility.Vector2;
+
 import graphics.Animation;
 import graphics.Texture;
 import logic_systems.Event;
