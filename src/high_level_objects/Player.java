@@ -1,11 +1,12 @@
-package high_level_objects;
+// Player.java
 
-import utility.Vector2;
+package high_level_objects;
 
 import graphics.Animation;
 import graphics.Texture;
 import logic_systems.Event;
 import logic_systems.Input;
+import utility.Vector2;
 
 import static org.lwjgl.glfw.GLFW.*;
 
@@ -13,6 +14,29 @@ public class Player extends Entity {
 
     Animation animationLeft = new Animation(3, 0.5f);
     Animation animationRight = new Animation(3, 0.5f);
+
+    /*
+
+    Animation animation = new Animation();
+
+    animation.addTexture("nach links gucken");
+    animation.addTexture("nach rechts gucken");
+
+    animation.addSlide("links gehen 1");
+    animation.addSlide("links gehen 2");
+    animation.addSlide("links gehen 3");
+
+    animation.addSlide("rechts gehen 1");
+    animation.addSlide("rechts gehen 2");
+    animation.addSlide("rechts gehen 3");
+
+    if (input.pressed(GLFW_KEY_A)) {
+            velocity.x = -movementSpeed;
+            if (input.clicked(GLFW_KEY_A)) animationLeft.resetState();
+            texture = animationLeft.update(deltaTime);
+    }
+
+    */
 
     Texture idleTexture;
     Texture jumpIdleTexture;

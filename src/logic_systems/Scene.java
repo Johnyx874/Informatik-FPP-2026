@@ -59,7 +59,7 @@ public class Scene {
         physicsObjects.add(obj);
         allObjects.add(obj);
 
-        Log.print("game_objects.PhysicsObject '" + obj.name + "' created!");
+        Log.print("core_objects.PhysicsObject '" + obj.name + "' created!");
 
         return obj;
     }
@@ -71,7 +71,7 @@ public class Scene {
 
         allObjects.add(obj);
 
-        Log.print("game_objects.Object2D '" + obj.name + "' created!");
+        Log.print("core_objects.Object2D '" + obj.name + "' created!");
 
         return obj;
     }

@@ -5,6 +5,7 @@ import java.util.ArrayList;
 public class Animation {
 
     private final ArrayList<Texture> textures = new ArrayList<>();
+    private final ArrayList<Texture> additionalTextures = new ArrayList<>();
 
     private final int slides;
     private final float durationPerSlide;

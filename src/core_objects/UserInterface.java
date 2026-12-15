@@ -41,7 +41,7 @@ public class UserInterface {
         buttons.add(obj);
         objects.add(obj);
 
-        Log.print("game_objects.ObjectGUI '" + obj.name + "' created!");
+        Log.print("core_objects.ObjectGUI '" + obj.name + "' created!");
 
         return obj;
     }

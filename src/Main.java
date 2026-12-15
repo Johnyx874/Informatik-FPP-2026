@@ -75,8 +75,6 @@ public class Main {
             userInterface.updateObjects(input);
             userInterface.render();
 
-            Log.print("" + deltaTime);
-
             glfwSwapBuffers(window.window);
 
         }

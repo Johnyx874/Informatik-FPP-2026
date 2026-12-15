@@ -105,25 +105,4 @@ public class Animation_Old {
         return textures.get(x);
     }
 
-    /*
-    float timer = 0.0f;
-    void update(float deltaTime) {
-
-        timer += deltaTime;
-
-        if (timer >= 0.25f) {
-            // animation switch to next slide
-
-
-
-            timer -= 0.25f;
-
-        }
-
-    }
-     */
-
-
-
-
 }

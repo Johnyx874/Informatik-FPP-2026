@@ -35,7 +35,7 @@ public class ObjectGUI {
 
         createMesh();
 
-        Log.print("game_objects.ObjectGUI '" + name + "' created!");
+        Log.print("core_objects.ObjectGUI '" + name + "' created!");
     }
 
     public ObjectGUI(String name, float x, float y, float scale, String texPath) {
@@ -51,7 +51,7 @@ public class ObjectGUI {
 
         createMesh();
 
-        Log.print("game_objects.ObjectGUI '" + name + "' created!");
+        Log.print("core_objects.ObjectGUI '" + name + "' created!");
     }
 
     public ObjectGUI(String name, float x, float y, float width, float height, String texPath) {
@@ -67,7 +67,7 @@ public class ObjectGUI {
 
         createMesh();
 
-        Log.print("game_objects.ObjectGUI '" + name + "' created!");
+        Log.print("core_objects.ObjectGUI '" + name + "' created!");
     }
 
     private void createMesh() {
