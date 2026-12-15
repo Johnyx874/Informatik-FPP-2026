@@ -1,9 +1,14 @@
 package logic_systems;
 
+import high_level_objects.Player;
+import high_level_objects.Entity;
+import core_objects.Object2D;
+import core_objects.PhysicsObject;
 import graphics.Camera2D;
 import graphics.Renderer2D;
 import graphics.Shader;
 import graphics.Window;
+import utility.Log;
 
 import java.util.ArrayList;
 

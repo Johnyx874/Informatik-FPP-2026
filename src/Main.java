@@ -1,7 +1,7 @@
 import high_level_objects.Player;
+import core_objects.UserInterface;
 import logic_systems.Input;
 import logic_systems.Scene;
-import game_objects.UserInterface;
 import graphics.Camera2D;
 import graphics.Shader;
 import graphics.Window;
